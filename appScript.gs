@@ -1,4 +1,4 @@
-function listFilesInFolder() {
+function driveFolderFileLister() {
   var sheet = SpreadsheetApp.getActiveSheet();
   // Clear existing content before appending (optional)
   sheet.clearContents();
